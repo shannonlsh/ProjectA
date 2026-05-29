@@ -1,0 +1,50 @@
+Last login: Fri May 29 13:35:48 on ttys000
+sihualoh@Sis-MacBook-Air ~ % mkdir Projects
+sihualoh@Sis-MacBook-Air ~ % cd Projects
+sihualoh@Sis-MacBook-Air Projects % mkdir ProjectA
+sihualoh@Sis-MacBook-Air Projects % cd ProjectA
+sihualoh@Sis-MacBook-Air ProjectA % ls
+sihualoh@Sis-MacBook-Air ProjectA % cmd
+zsh: command not found: cmd
+sihualoh@Sis-MacBook-Air ProjectA % git init
+sihualoh@Sis-MacBook-Air ProjectA % git remote add origin https://github.com/shannonlsh/ProjectA.git
+sihualoh@Sis-MacBook-Air ProjectA % git remote -v
+
+origin  https://github.com/<your github username>/ProjectA.git (fetch)
+origin  https://github.com/<your github username>/ProjectA.git (push)
+origin	https://github.com/shannonlsh/ProjectA.git (fetch)
+origin	https://github.com/shannonlsh/ProjectA.git (push)
+zsh: invalid mode specification
+zsh: missing delimiter for 'u' glob qualifier
+sihualoh@Sis-MacBook-Air ProjectA % git remote -v
+origin	https://github.com/shannonlsh/ProjectA.git (fetch)
+origin	https://github.com/shannonlsh/ProjectA.git (push)
+sihualoh@Sis-MacBook-Air ProjectA % echo "# ProjectA" >> README.md
+sihualoh@Sis-MacBook-Air ProjectA % S nano index.html
+zsh: command not found: S
+sihualoh@Sis-MacBook-Air ProjectA % nano index.html
+
+  UW PICO 5.09                  File: index.html                  Modified  
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>My First Heading</h1>
+<p>My first paragraph.</p>
+
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
+
+                          [ Unknown Command: ^[ ]                           
+^G Get Help ^O WriteOut ^R Read File^Y Prev Pg  ^K Cut Text ^C Cur Pos  
+^X Exit     ^J Justify  ^W Where is ^V Next Pg  ^U UnCut Tex^T To Spell 
